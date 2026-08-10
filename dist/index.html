@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a0f1a">
+    <meta name="description" content="Spider">
+    <meta name="keywords" content="news, social media, stories, short videos, chat, messenger, spider, breaking news, world news, social network">
+    <meta name="author" content="Spider News">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large">
+    <meta name="application-name" content="Spider News">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Spider">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="google" content="notranslate">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="cleartype" content="on">
+
+    <!-- ── Open Graph (Facebook, WhatsApp, Telegram) ─────────────── -->
+    <meta property="og:site_name" content="Spider News">
+    <meta property="og:type" content="website">
+<meta property="og:title" content="Spider News - Real-time Social News Platform">
+    <meta property="og:description" content="Stay informed with the latest news, share stories, short videos, and chat securely. Works on Android, iPhone, Windows, Mac, and Linux.">
+    <meta property="og:image" content="/icons/icon-512x512.svg">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta name="twitter:image" content="/icons/icon-512x512.svg">
+    <meta property="og:locale" content="en_US">
+
+    <!-- ── Twitter Card ─────────────────────────────────────────── -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Spider News - Real-time Social News Platform">
+    <meta name="twitter:description" content="Stay informed with the latest news, share stories, short videos, and chat securely. Works on Android, iPhone, Windows, Mac, and Linux.">
+    <meta name="twitter:image" content="/icons/icon-512x512.svg">
+
+<!-- ── Canonical URL ────────────────────────────────────────── -->
+    <link rel="canonical" href="https://spider-news-op49.onrender.com/">
+
+    <title>Spider</title>
+
+    <!-- Structured Data (JSON-LD) for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+"@type": "WebSite",
+      "name": "Spider News",
+      "alternateName": "Spider",
+      "url": "https://spider-news-op49.onrender.com/",
+      "description": "Spider News - Real-time social news platform. Stay informed, share stories, short videos, and chat securely.",
+      "inLanguage": "en",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Preconnect and DNS prefetch for faster video/media loading -->
+    <link rel="dns-prefetch" href="//localhost">
+    <link rel="dns-prefetch" href="//127.0.0.1">
+    <link rel="preconnect" href="http://127.0.0.1:8080">
+    <link rel="preconnect" href="http://localhost:8080">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    <!-- Favicon / Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/icons/icon-192x192.svg">
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.svg">
+    <link rel="apple-touch-icon" sizes="192x192" href="/icons/icon-192x192.svg">
+    <link rel="apple-touch-icon" sizes="512x512" href="/icons/icon-512x512.svg">
+
+    <!-- iOS Splash Screens -->
+    <link rel="apple-touch-startup-image" href="/icons/icon-512x512.svg" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3)">
+    <link rel="apple-touch-startup-image" href="/icons/icon-512x512.svg" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2)">
+
+    <!-- iOS App Links -->
+    <link rel="apple-touch-startup-image" href="/icons/icon-512x512.svg">
+
+    <!-- Windows / IE -->
+    <meta name="msapplication-TileColor" content="#0a0f1a">
+    <meta name="msapplication-TileImage" content="/icons/icon-192x192.svg">
+    <meta name="msapplication-config" content="none">
+
+    <!-- UC Browser -->
+    <meta name="full-screen" content="yes">
+    <meta name="browsermode" content="application">
+
+    <!-- Samsung -->
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <!-- Legacy Browser Support -->
+    <!--[if IE]>
+    <meta http-equiv="cleartype" content="on">
+    <![endif]-->
+
+    <!-- PWA Update Prompt (hidden by default) -->
+    <style>
+      #pwa-update-prompt {
+        position: fixed;
+        bottom: 16px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #1a1f2e;
+        color: #fff;
+        padding: 12px 24px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        display: none;
+        align-items: center;
+        gap: 16px;
+        z-index: 9999;
+        font-family: 'Inter', sans-serif;
+        border: 1px solid rgba(108, 99, 255, 0.3);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+      #pwa-update-prompt.show {
+        display: flex;
+      }
+      #pwa-update-btn {
+        background: #6c63ff;
+        color: #fff;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+      }
+      #pwa-update-btn:hover {
+        background: #5a52e0;
+      }
+      #pwa-update-close {
+        background: none;
+        border: none;
+        color: #888;
+        cursor: pointer;
+        font-size: 18px;
+        padding: 4px;
+      }
+      #pwa-install-prompt {
+        position: fixed;
+        bottom: 80px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #1a1f2e;
+        color: #fff;
+        padding: 16px 24px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        display: none;
+        align-items: center;
+        gap: 16px;
+        z-index: 9998;
+        font-family: 'Inter', sans-serif;
+        border: 1px solid rgba(108, 99, 255, 0.3);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+      #pwa-install-prompt.show {
+        display: flex;
+      }
+      #pwa-install-btn {
+        background: #6c63ff;
+        color: #fff;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+        white-space: nowrap;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/main-Bod53kKl.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-BYJvmQMP.css">
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- PWA Update Prompt -->
+    <div id="pwa-update-prompt">
+      <span>📦 تحديث جديد متاح</span>
+      <button id="pwa-update-btn">تحديث الآن</button>
+      <button id="pwa-update-close">✕</button>
+    </div>
+
+    <!-- PWA Install Prompt -->
+    <div id="pwa-install-prompt">
+      <span>📱 تثبيت التطبيق</span>
+      <button id="pwa-install-btn">تثبيت</button>
+    </div>
+
+
+    <script>
+      // ─── White-screen protection ────────────────────────────────
+      // If the app fails to boot (e.g. a stale PWA/service-worker
+      // cache or a dev server that is not reachable), show a friendly
+      // reload button instead of a blank white page.
+      (function () {
+        var bootTimer = setTimeout(function () {
+          var el = document.getElementById('boot-error');
+          if (el) el.classList.remove('hidden');
+        }, 8000);
+
+        function booted() {
+          clearTimeout(bootTimer);
+          var el = document.getElementById('boot-error');
+          if (el) el.remove();
+        }
+
+        // Mark the app as booted once the module script executes.
+        window.addEventListener('load', function () {
+          // Vue mounts into #app; if it has content the app booted.
+          setTimeout(function () {
+            var appRoot = document.getElementById('app');
+            if (appRoot && appRoot.children.length > 0) booted();
+          }, 3000);
+        });
+      })();
+    </script>
+    <div id="boot-error" class="hidden">
+      <div class="boot-box">
+        <div class="boot-spinner"></div>
+        <p>تعذّر تشغيل التطبيق. هل الخادم يعمل؟</p>
+        <button onclick="location.reload()">إعادة المحاولة</button>
+      </div>
+      <style>
+        #boot-error {
+          position: fixed; inset: 0; z-index: 99999;
+          display: flex; align-items: center; justify-content: center;
+          background: #0a0f1a; font-family: 'Inter', sans-serif;
+        }
+        #boot-error.hidden { display: none; }
+        .boot-box { text-align: center; color: #e2e8f0; padding: 24px; }
+        .boot-spinner {
+          width: 36px; height: 36px; margin: 0 auto 16px;
+          border: 3px solid rgba(255,255,255,0.15);
+          border-top-color: #00e676; border-radius: 50%;
+          animation: bootSpin 0.8s linear infinite;
+        }
+        @keyframes bootSpin { to { transform: rotate(360deg); } }
+        .boot-box p { margin: 0 0 16px; font-size: 15px; }
+        .boot-box button {
+          background: #00e676; color: #000; border: none;
+          padding: 10px 24px; border-radius: 10px; font-weight: 700; cursor: pointer;
+        }
+      </style>
+    </div>
+  </body>
+</html>

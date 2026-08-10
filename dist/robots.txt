@@ -1,0 +1,15 @@
+# Spider News — robots.txt
+# السماح لـ Googlebot وجميع محركات البحث بفهرسة الموقع
+
+User-agent: *
+Allow: /
+Disallow: /uploads/
+
+# فهرسة PWA / Service Worker
+User-agent: Googlebot
+Allow: /
+Allow: /manifest.webmanifest
+Allow: /icons/
+
+# إشارة إلى خريطة الموقع
+Sitemap: /sitemap.xml
